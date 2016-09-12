@@ -15,6 +15,7 @@ Design/Architectural improvement list:
 * Add ability for parents to add interest payouts on selected accounts (This has been proven to motivate children to save rather than just spend).
 * Ability for user to dump their data into a spreadsheet
 * Add daily chron job script for updating allowances so payout date is done
+* Add second parent login
 
 Functionality improvement list:
 * Interest accrual capabilities on sub accounts
