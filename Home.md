@@ -18,5 +18,6 @@ Design/Architectural improvement list:
 
 Functionality improvement list:
 * Interest accrual capabilities on sub accounts
+* Allow comments to be amended on the ledger.
 
 
