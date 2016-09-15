@@ -1,5 +1,3 @@
-# Current code is in an ALPHA state
-
 ## kidallowance.net
  Helping parents track allowances since 2016!
 
