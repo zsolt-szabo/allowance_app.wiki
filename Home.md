@@ -14,6 +14,7 @@ Design/Architectural improvement list:
 * Ability for user to dump their data into a spreadsheet
 * ~~Add daily chron job script for updating allowances so payout date is done~~ Completed.
 * Add second parent login
+* Add ability to split allowance by dollar amounts as well as percentages.
 
 Functionality improvement list:
 * Interest accrual capabilities on sub accounts
